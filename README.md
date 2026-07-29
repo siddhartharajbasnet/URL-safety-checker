@@ -24,3 +24,5 @@ Python 3.10 or above. No external packages needed.
 - url_checker.py — core algorithm and CLI
 - url_checker_gui.py — Tkinter GUI application
 - sample_urls.txt — test URLs for batch checking
+
+Submission: 29 July 2026
